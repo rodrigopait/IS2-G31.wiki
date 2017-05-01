@@ -1,4 +1,4 @@
-**### Entrega 3 **
+### Entrega 3
 
 [Riesgos ](https://drive.google.com/file/d/0B0ifxTpPkpgXakVmQUhiTzV3ekE/view?usp=sharing)
 
