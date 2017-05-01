@@ -1,7 +1,7 @@
 ### Entrega 3
 
 [Riesgos ](https://drive.google.com/file/d/0B0ifxTpPkpgXakVmQUhiTzV3ekE/view?usp=sharing)
-[PGP ] (https://docs.google.com/document/d/1JWAVrokePzHNdVXrtJbAPW_HSx9MOsAUKTnY66tPZDY/edit?usp=sharing)
+[PGP ](https://docs.google.com/document/d/1JWAVrokePzHNdVXrtJbAPW_HSx9MOsAUKTnY66tPZDY/edit?usp=sharing)
 
 ***
 
